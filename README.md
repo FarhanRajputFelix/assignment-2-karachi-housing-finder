@@ -2,6 +2,8 @@
 
 PSEB AI Bootcamp, Assignment 2 (Week 2, Day 2). Pandas + NumPy + SQLite + Streamlit.
 
+**Live app:** https://karachi-housing-finder.streamlit.app/
+
 Cleans messy Karachi property listings into SQLite, finds the homes closest to a buyer's
 Bedrooms / Sq Ft / Budget, and shows honest price charts.
 
@@ -10,6 +12,7 @@ Bedrooms / Sq Ft / Budget, and shows honest price charts.
 ```
 housing_service.py   ETL pipeline, SQL queries, closest-home matcher
 app.py               Streamlit app (matcher, SQL explorer, 3 charts, ETL audit)
+.streamlit/          theme config
 tests/               pytest suite
 data/raw/            untouched input CSVs
 data/cleaned/        generated: karachi_housing.db (git-ignored) and quality_report.json
@@ -53,5 +56,5 @@ and sqft vs price scatter coloured by neighborhood (legend "Neighborhood"), each
 
 ## Deploy on Streamlit Cloud
 
-Create an app from this repo, branch `main`, main file `app.py`. No secrets are needed; the database
+Deployed at https://karachi-housing-finder.streamlit.app/. To redeploy, create an app from this repo, branch `main`, main file `app.py`. No secrets are needed; the database
 is rebuilt from `data/raw/` on first load.
